@@ -73,7 +73,7 @@ XacatonAndroid/
 
 Запуск:
 1. Backend
-Репозиторий: https://github.com/TigrylaRUS/XacatonBackend.
+Репозиторий: https://github.com/TigrylaRUS/XacatonBackendGames.
 1. Установи PostgreSQL, создай БД xakaton.
 2. Установи Ollama, скачай модель:
    ollama pull gemma3:4b
